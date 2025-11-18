@@ -1,1 +1,1 @@
-Welcome to the GraduationResearch_Ver2 wiki!
+# 双方向予測符号化SNN "bSpNCN"
